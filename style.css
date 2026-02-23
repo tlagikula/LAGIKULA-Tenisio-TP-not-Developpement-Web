@@ -1,0 +1,15 @@
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+.header-titre{
+    color: #fff;
+    text-align: center;
+    line-height: 80px;
+}
+.footer-titre{
+    color: #333;
+    text-align: center;
+}
+
